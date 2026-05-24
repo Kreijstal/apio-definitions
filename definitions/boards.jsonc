@@ -728,6 +728,15 @@
       "extra-args": "-c ft2232 -v --file-type bin"
     }
   },
+  // https://digilent.com/reference/programmable-logic/nexys-video/start
+  "nexys-video": {
+    "description": "Digilent Nexys Video",
+    "fpga-id": "xc7a200tsbg484-1",
+    "programmer": {
+      "id": "openfpgaloader",
+      "extra-args": "-b nexysVideo"
+    }
+  },
   // https://github.com/Oak-Development-Technologies/IcyBlue
   "odt-icyblue-feather": {
     "legacy-name": "ODT_IcyBlue_Feather",

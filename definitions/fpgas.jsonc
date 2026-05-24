@@ -796,5 +796,26 @@
       "nextpnr-family": "GW2A-18C",
       "packer-device": "GW2A-18C"
     }
+  },
+  //
+  //
+  // ============= XILINX 7-SERIES ARCHITECTURE
+  //
+  // Architecture specific params:
+  //    'yosys-family': The value to pass to yosys synth_xilinx -family.
+  //    'chipdb':       The nextpnr-xilinx chip database basename.
+  //    'prjxray-db':   The Project X-Ray database family directory.
+  //    'part-yaml':    The Project X-Ray part directory containing part.yaml.
+  //
+  "xc7a200tsbg484-1": {
+    "part-num": "XC7A200TSBG484-1",
+    "arch": "xilinx",
+    "size": "200t",
+    "xilinx-params": {
+      "yosys-family": "xc7",
+      "chipdb": "xc7a200tsbg484-1",
+      "prjxray-db": "artix7",
+      "part-yaml": "xc7a200tsbg484-1"
+    }
   }
 }
